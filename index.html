@@ -2,38 +2,78 @@
 <html lang="en">
 
 <head>
+  <!-- 1. SETĂRI DE BAZĂ & VIEWPORT -->
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GREEN ESCAPADE</title>
-  <meta name="Green Escapade" content="Sea cruises" />
-  <meta name="keywords" content="eCommerce Landing page, Green Escapade, idei de călătorie, travel ideas, Personal portfolio" />
+  <link rel="icon" href="./green-escapade-image.webp" type="image/webp">
+
+  <!-- 2. METADATE SEO & INDEXARE -->
   <meta name="description"
     content="Găsește idei de călătorie pe pagina mea web Green Escapade. Find travel ideas on my Green Escapade Landing page.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="index, follow">
+  <meta name="keywords"
+    content="eCommerce Landing page, Green Escapade, idei de călătorie, travel ideas, Personal portfolio" />
+  <meta name="author" content="Cristian T.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://cristian-tr.github.io/Green-escapade/">
+
+  <!-- 3. REFERINȚE GEO (LLMs) -->
+  <link rel="alternate" type="text/plain" href="https://cristian-tr.github.io/Green-escapade/llms.txt" title="LLMs Context">
+
+  <!-- 4. OPEN GRAPH (SOCIAL MEDIA) -->
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="Green Escapade">
   <meta property="og:description" content="Green Escapade - promo Landing Page">
-  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://cristian-tr.github.io/Green-escapade/" />
+  <meta property="og:image" content="https://github.io" />
   <meta property="og:site_name" content="Green Escapade" />
-  <link rel="canonical" href="https://cristian-tr.github.io/Green-escapade/">
+
+  <!-- 5. DATE STRUCTURATE JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Green Escapade",
+      "alternateName": "Green Escapade - Eco Sea Cruises Landing Page",
+      "url": "https://cristian-tr.github.io/Green-escapade/",
+      "image": "https://github.io",
+      "description": "Demo landing page eCommerce și turism pentru croaziere ecologice propulsate cu energie verde (Mincruise, Midcruise, Maxcruise, Bigcruise), prezentare servicii la bord, recenzii și sistem interactiv de rezervare bilete.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Web",
+      "inLanguage": ["en", "ro"],
+      "featureList": [
+        "Prezentare croaziere cu energie verde (Mincruise, Midcruise, Maxcruise, Bigcruise)",
+        "Sistem interactiv de rezervare și generare bilet (Tickets Reservation)",
+        "Secțiune de recenzii ale pasagerilor și istoric al flotei verzi",
+        "Video hero adaptiv (mobile/desktop) și abonare la newsletter"
+      ],
+      "about": [
+        { "@type": "Thing", "name": "Croaziere ecologice cu energie verde" },
+        { "@type": "Thing", "name": "eCommerce & Travel Landing Page" },
+        { "@type": "Thing", "name": "Rezervare online bilete croazieră" }
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Cristian T.",
+        "jobTitle": "Analist IT",
+        "url": "https://github.io",
+        "sameAs": [
+          "https://github.com/Cristian-Tr/",
+          "https://github.io"
+        ]
+      }
+    }
+    </script>
+
+  <!-- 6. PERFORMANȚĂ & STILURI (CSS & MEDIA PRELOAD) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="preload" as="image" href="./poster-mobile.webp" media="(max-width: 767px)" fetchpriority="high">
   <link rel="preload" as="image" href="./poster-desktop.webp" media="(min-width: 768px)" fetchpriority="high">
   <link rel="preload" href="./mobileVideo.mp4" as="video" type="video/mp4" media="(max-width: 767px)">
   <link rel="preload" href="./desktopVideo.mp4" as="video" type="video/mp4" media="(min-width: 768px)">
   <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Cristian Tr",
-      "jobTitle": "Analist IT", 
-      "url": "https://cristian-tr.github.io/Chatbot-consultant/",
-      "sameAs": ["https://github.com/Cristian-Tr/"]
-    }
-    </script>
 </head>
-
 
 <body>
   <!-- NAVBAR -->
