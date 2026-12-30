@@ -76,7 +76,7 @@ h3 {
 
 h4 {
   font-weight: 500;
-  text-align: center;
+  text-align: justify;
   color: springgreen;
   text-shadow: .3px .3px .3px black;
 }
@@ -772,10 +772,11 @@ header h4 {
 }
 
 .reviews {
+  font-size: 1em;
   text-align: justify;
   margin: 8px;
-  font-weight: 300;
-  text-shadow: .5px .8px 1px black;
+  font-weight: 500;
+  text-shadow: .1px .1px 1px black;
 }
 
 .customers-image {
